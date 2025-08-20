@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<soundbank>
+  <file_name>C:\Users\funni\Downloads\Fmod Bank Tools-2-1-0-1-8-1755311216\fsb\card_rare_musketeer.fsb</file_name>
+  <profile>
+    <format>Vorbis</format>
+    <quality>82</quality>
+  </profile>
+  <content>
+    <subsound>
+      <file>C:\Users\funni\OneDrive\Desktop\card_rare_musketeer\\musketeer_deploy_01.wav</file>
+    </subsound>
+    <subsound>
+      <file>C:\Users\funni\OneDrive\Desktop\card_rare_musketeer\\knight_footstep_03.wav</file>
+    </subsound>
+    <subsound>
+      <file>C:\Users\funni\OneDrive\Desktop\card_rare_musketeer\\knight_footstep_04.wav</file>
+    </subsound>
+    <subsound>
+      <file>C:\Users\funni\OneDrive\Desktop\card_rare_musketeer\\musket_fire_02.wav</file>
+    </subsound>
+    <subsound>
+      <file>C:\Users\funni\OneDrive\Desktop\card_rare_musketeer\\musketeer_reload_01.wav</file>
+    </subsound>
+    <subsound>
+      <file>C:\Users\funni\OneDrive\Desktop\card_rare_musketeer\\knight_footstep_01.wav</file>
+    </subsound>
+    <subsound>
+      <file>C:\Users\funni\OneDrive\Desktop\card_rare_musketeer\\musket_impact_01.wav</file>
+    </subsound>
+    <subsound>
+      <file>C:\Users\funni\OneDrive\Desktop\card_rare_musketeer\\knight_footstep_02.wav</file>
+    </subsound>
+  </content>
+</soundbank>
